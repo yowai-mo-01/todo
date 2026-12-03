@@ -1,0 +1,57 @@
+body{
+  background-color: rgb(201, 156, 234);
+}
+button{
+
+  color: rgb(94, 5, 92);
+  border-radius: 5px;
+  border: solid ;
+}
+input{
+
+  border-radius: 10px;
+  background-color: rgb(239, 184, 229);
+}
+
+
+div{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  
+}
+ul{
+  display: flex;
+  flex-direction: column;
+  list-style: circle ;
+  
+  margin-left: 165px;
+
+}
+
+ul li {
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+
+ul li:hover {
+    color: var(--item-color); 
+}
+
+
+/* Smooth transition so the color change looks professional */
+button {
+    transition: background-color 0.3s ease, color 0.3s ease;
+    cursor: pointer; /* Changes the mouse cursor to a clicking hand */
+}
+
+/* What happens when you hover over the button */
+button:hover {
+    background-color: rgb(115, 32, 136); /* Dark purple background */
+    color: rgb(201, 156, 234);  
+    border: solid black;       /* Light purple text */
+}
+
+
+
